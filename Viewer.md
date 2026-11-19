@@ -10,8 +10,6 @@ When you open a JSON file, the Viewer displays the overall graph. Nodes represen
 
 ![DACLhound graph overview](images/01-graph-overview.png)
 
-![Main graph with visible relationships](images/02-default-graph.png)
-
 ### Select an object
 
 Click a node to focus it and view its details in the right-hand panel. The graph focuses on relationships relevant to that object. Available sections depend on the object type and may include **Members**, **Member Of**, **Outbound Object Control**, and **Inbound Object Control**.
